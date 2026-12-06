@@ -2,21 +2,30 @@ package com.example.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-// Core Brand Palette (#100D1D purplish-black + #A855F7 neon purple)
-val VoidBlack = Color(0xFF100D1D)
-val DeepObsidian = Color(0xFF0A0814)
-val GlassSurfaceBase = Color(0xFF1B1530)
-val GlassSurfaceElevated = Color(0xFF241C3F)
+// Authentic Pinterest Brand Palette
+val PinRed = Color(0xFFE60023)
+val PinRedDark = Color(0xFFAD081B)
+val PinRedSoft = Color(0xFFFFE5E9)
 
-val NeonPurple = Color(0xFFA855F7)
-val NeonLavender = Color(0xFFC084FC)
-val ElectricViolet = Color(0xFF7E22CE)
-val SoftLilac = Color(0xFFE9D5FF)
+// Light Surface Tokens
+val LightBackground = Color(0xFFFFFFFF)
+val LightSurface = Color(0xFFFFFFFF)
+val LightSurfaceVariant = Color(0xFFEFEFEF)
+val LightSurfaceContainer = Color(0xFFF6F6F6)
+val LightInk = Color(0xFF111111)
+val LightInkSecondary = Color(0xFF5F5F5F)
+val LightOutline = Color(0xFFCDCDCD)
 
-// Semantic & Status Colors
-val CyberMint = Color(0xFF2DD4BF)
-val AmberWarning = Color(0xFFFBBF24)
-val CoralAlert = Color(0xFFF43F5E)
-val TextPrimary = Color(0xFFF5F3FF)
-val TextSecondary = Color(0xFFB4A9D6)
-val TextMuted = Color(0xFF7E73A3)
+// Dark Surface Tokens
+val DarkBackground = Color(0xFF111111)
+val DarkSurface = Color(0xFF191919)
+val DarkSurfaceVariant = Color(0xFF282828)
+val DarkSurfaceContainer = Color(0xFF202020)
+val DarkInk = Color(0xFFFFFFFF)
+val DarkInkSecondary = Color(0xFFB3B3B3)
+val DarkOutline = Color(0xFF3A3A3A)
+
+// Semantic Tokens
+val EmeraldSuccess = Color(0xFF0F7B4C)
+val AmberNotice = Color(0xFFD97706)
+val CrimsonDanger = Color(0xFFD92D20)

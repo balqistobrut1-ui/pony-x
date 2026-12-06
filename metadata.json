@@ -1,6 +1,6 @@
 {
-  "name": "PonyX",
-  "description": "Floating companion panel for Pony Town with speed presets, player target tracking architecture, and persistent overlay settings.",
+  "name": "PinHorn",
+  "description": "Galeri inspirasi visual bergaya Pinterest dengan koleksi board, mode aman (Safe Mode), filter 18+, dan panel moderasi.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
