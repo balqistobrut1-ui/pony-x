@@ -1,0 +1,6 @@
+{
+  "name": "PonyX",
+  "description": "Floating companion panel for Pony Town with speed presets, player target tracking architecture, and persistent overlay settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

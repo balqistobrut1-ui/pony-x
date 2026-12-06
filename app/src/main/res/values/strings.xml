@@ -1,0 +1,80 @@
+<resources>
+    <string name="app_name">PonyX</string>
+    <string name="tagline">Companion Panel untuk Pony Town</string>
+
+    <!-- Navigation -->
+    <string name="nav_overlay">Overlay</string>
+    <string name="nav_controls">Speed &amp; TP</string>
+    <string name="nav_esp">Player ESP</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Overlay & Permissions -->
+    <string name="overlay_title">Floating Companion</string>
+    <string name="overlay_status_active">Panel Overlay Aktif</string>
+    <string name="overlay_status_inactive">Overlay Nonaktif</string>
+    <string name="overlay_permission_title">Izin Tampil di Atas Aplikasi Lain</string>
+    <string name="overlay_permission_granted">Izin Overlay Aktif</string>
+    <string name="overlay_permission_missing">Diperlukan untuk menampilkan panel mengambang di atas game Pony Town</string>
+    <string name="overlay_grant_permission">Berikan Izin Overlay</string>
+    <string name="overlay_notification_title">Izin Notifikasi Layanan</string>
+    <string name="overlay_notification_desc">Diperlukan agar status Foreground Service overlay tetap terlihat di bilah notifikasi</string>
+    <string name="overlay_notification_grant">Izinkan Notifikasi</string>
+    <string name="overlay_enable_action">Aktifkan Floating Overlay</string>
+    <string name="overlay_disable_action">Matikan Floating Overlay</string>
+    <string name="overlay_drag_hint">Panel dapat digeser bebas, diminimize menjadi orb ringkas, atau ditutup kapan saja tanpa menghalangi layar game.</string>
+
+    <!-- Foreground Service Notification -->
+    <string name="fgs_channel_name">PonyX Floating Overlay</string>
+    <string name="fgs_channel_desc">Menjaga panel companion PonyX tetap aktif di atas aplikasi lain</string>
+    <string name="fgs_notif_title">PonyX Companion Aktif</string>
+    <string name="fgs_notif_text">Panel mengambang siap digunakan. Ketuk untuk membuka kontrol.</string>
+    <string name="fgs_action_open">Buka PonyX</string>
+    <string name="fgs_action_stop">Tutup Overlay</string>
+
+    <!-- Speed Control -->
+    <string name="speed_control_title">Speed Control</string>
+    <string name="speed_current_label">Kecepatan Saat Ini</string>
+    <string name="speed_preset_normal">Normal</string>
+    <string name="speed_preset_fast">Fast</string>
+    <string name="speed_preset_very_fast">Very Fast</string>
+    <string name="speed_preset_custom">Custom</string>
+    <string name="speed_integration_notice">Status Integrasi: Preset tersimpan di perangkat. Nilai ini tidak mengubah kecepatan di dalam game karena Pony Town tidak menyediakan API kecepatan resmi.</string>
+
+    <!-- Player Teleport -->
+    <string name="teleport_title">Player Teleport</string>
+    <string name="teleport_nickname_label">Nickname Pemain</string>
+    <string name="teleport_nickname_hint">Contoh: StarlightNova</string>
+    <string name="teleport_search_btn">Search Player</string>
+    <string name="teleport_btn">Teleport</string>
+    <string name="teleport_selected_target">Target Terpilih</string>
+    <string name="teleport_no_target">Belum ada target yang dicari</string>
+    <string name="teleport_unsupported_status">Belum Didukung: Pony Town tidak menyediakan API atau akses resmi untuk pencarian pemain langsung maupun teleportasi.</string>
+
+    <!-- Player ESP -->
+    <string name="esp_title">Player ESP</string>
+    <string name="esp_toggle_label">ESP Overlay Tracking</string>
+    <string name="esp_nickname_label">Nickname / ID Pemain</string>
+    <string name="esp_alias_label">Alias (Opsional)</string>
+    <string name="esp_add_target_btn">Add Target</string>
+    <string name="esp_saved_targets">Daftar Target Tersimpan</string>
+    <string name="esp_empty_targets">Belum ada target tersimpan. Tambahkan nickname pemain untuk menyiapkan daftar pantauan.</string>
+    <string name="esp_integration_waiting">Arsitektur Siap — Menunggu sumber data game yang valid. PonyX tidak menampilkan lokasi atau radar palsu.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_overlay_toggle">Floating Overlay</string>
+    <string name="settings_opacity_label">Opacity Panel</string>
+    <string name="settings_size_label">Ukuran Panel</string>
+    <string name="settings_size_compact">Compact</string>
+    <string name="settings_size_medium">Medium</string>
+    <string name="settings_size_large">Large</string>
+    <string name="settings_theme_label">Tema Tampilan</string>
+    <string name="settings_reset_btn">Reset Settings</string>
+    <string name="settings_datastore_note">Semua pengaturan disimpan secara permanen menggunakan Jetpack DataStore.</string>
+
+    <!-- Floating Panel Controls -->
+    <string name="panel_minimize">Minimize panel</string>
+    <string name="panel_close">Tutup overlay</string>
+    <string name="panel_expand">Buka panel PonyX</string>
+    <string name="panel_drag">Geser panel</string>
+</resources>
